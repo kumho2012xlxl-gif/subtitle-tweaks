@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "subtitle_tweaks",
+  "version": "${version}",
+  "name": "Subtitle Tweaks",
+  "description": "Client-side subtitle customization.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.subtitletweaks.SubtitleTweaksClient"],
+    "modmenu": ["com.example.subtitletweaks.ModMenuIntegration"]
+  },
+  "mixins": ["subtitle_tweaks.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*", "cloth-config": "*" }
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.subtitletweaks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["SubtitlesHudMixin"],
+  "injector": { "defaultRequire": 0 }
+}
